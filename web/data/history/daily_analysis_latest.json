@@ -1,670 +1,673 @@
 {
-  "date": "20261129",
-  "previous_date": "20261128",
+  "date": "20261130",
+  "previous_date": "20261129",
   "player_count": 1061,
   "event_summary": {
-    "entry": 1,
+    "entry": 0,
     "exit": 0,
-    "rank_up": 47,
-    "rank_down": 41,
-    "level_up": 1,
-    "level_down": 1,
+    "rank_up": 41,
+    "rank_down": 37,
+    "level_up": 2,
+    "level_down": 0,
     "server_change": 0,
-    "guild_change": 0,
-    "total": 91
+    "guild_change": 8,
+    "total": 88
   },
   "rankings": {
     "rank_up": [
       {
-        "character": "おすぎとぴーこ",
-        "group": "Virba",
-        "old_rank": 47,
-        "new_rank": 43,
-        "change": 4
-      },
-      {
-        "character": "シンデレラボーイ",
-        "group": "Virba",
-        "old_rank": 79,
-        "new_rank": 75,
-        "change": 4
-      },
-      {
-        "character": "超フェンリル",
-        "group": "Virba",
-        "old_rank": 92,
-        "new_rank": 88,
-        "change": 4
-      },
-      {
-        "character": "coko",
+        "character": "ももちん",
         "group": "Eda",
-        "old_rank": 97,
-        "new_rank": 93,
-        "change": 4
+        "old_rank": 38,
+        "new_rank": 31,
+        "change": 7
       },
       {
-        "character": "にー",
+        "character": "Bye",
         "group": "Virba",
+        "old_rank": 34,
+        "new_rank": 32,
+        "change": 2
+      },
+      {
+        "character": "ーMofyー",
+        "group": "Virba",
+        "old_rank": 37,
+        "new_rank": 35,
+        "change": 2
+      },
+      {
+        "character": "ADA",
+        "group": "Eda",
         "old_rank": 49,
-        "new_rank": 46,
-        "change": 3
-      },
-      {
-        "character": "oばいきんまんo",
-        "group": "Virba",
-        "old_rank": 80,
-        "new_rank": 77,
-        "change": 3
-      },
-      {
-        "character": "o葵o",
-        "group": "Virba",
-        "old_rank": 84,
-        "new_rank": 81,
-        "change": 3
-      },
-      {
-        "character": "S2000",
-        "group": "Virba",
-        "old_rank": 22,
-        "new_rank": 20,
+        "new_rank": 47,
         "change": 2
       },
       {
-        "character": "羌かーい",
-        "group": "Eda",
-        "old_rank": 47,
-        "new_rank": 45,
-        "change": 2
-      },
-      {
-        "character": "oどきんちゃんo",
+        "character": "バステト",
         "group": "Virba",
-        "old_rank": 75,
-        "new_rank": 73,
+        "old_rank": 53,
+        "new_rank": 51,
         "change": 2
       },
       {
-        "character": "かいりちゃま",
+        "character": "ちゅるななちゃま",
         "group": "Eda",
-        "old_rank": 82,
-        "new_rank": 80,
+        "old_rank": 58,
+        "new_rank": 56,
         "change": 2
       },
       {
-        "character": "ダディ",
-        "group": "Eda",
-        "old_rank": 99,
-        "new_rank": 97,
-        "change": 2
-      },
-      {
-        "character": "闇金ウサジマくん",
+        "character": "T4Y",
         "group": "Virba",
-        "old_rank": 12,
-        "new_rank": 11,
-        "change": 1
+        "old_rank": 68,
+        "new_rank": 66,
+        "change": 2
       },
       {
-        "character": "すずこだよ",
+        "character": "ワンタロウ",
         "group": "Eda",
-        "old_rank": 18,
-        "new_rank": 17,
-        "change": 1
+        "old_rank": 77,
+        "new_rank": 75,
+        "change": 2
       },
       {
-        "character": "どどちゃま",
+        "character": "こたまん",
         "group": "Eda",
-        "old_rank": 24,
-        "new_rank": 23,
-        "change": 1
+        "old_rank": 78,
+        "new_rank": 76,
+        "change": 2
       },
       {
-        "character": "へびちん",
-        "group": "Eda",
+        "character": "ひまちゃん",
+        "group": "Virba",
         "old_rank": 25,
         "new_rank": 24,
         "change": 1
       },
       {
-        "character": "かりぶた",
-        "group": "Eda",
-        "old_rank": 29,
-        "new_rank": 28,
-        "change": 1
-      },
-      {
-        "character": "大国ちゃま",
-        "group": "Eda",
-        "old_rank": 30,
-        "new_rank": 29,
-        "change": 1
-      },
-      {
-        "character": "もふもふらんど",
+        "character": "ーAMIー",
         "group": "Virba",
-        "old_rank": 31,
-        "new_rank": 30,
-        "change": 1
-      },
-      {
-        "character": "ひろぽん",
-        "group": "Eda",
         "old_rank": 32,
         "new_rank": 31,
         "change": 1
       },
       {
-        "character": "あきちゃま",
-        "group": "Eda",
-        "old_rank": 33,
-        "new_rank": 32,
-        "change": 1
-      },
-      {
-        "character": "ーAMIー",
-        "group": "Virba",
-        "old_rank": 33,
-        "new_rank": 32,
-        "change": 1
-      },
-      {
-        "character": "ぽむ爺ちゃま",
-        "group": "Eda",
-        "old_rank": 34,
-        "new_rank": 33,
-        "change": 1
-      },
-      {
-        "character": "まやちん",
-        "group": "Eda",
-        "old_rank": 35,
-        "new_rank": 34,
-        "change": 1
-      },
-      {
-        "character": "Chieften",
+        "character": "珍獄卿",
         "group": "Eda",
         "old_rank": 36,
         "new_rank": 35,
         "change": 1
       },
       {
-        "character": "珍獄卿",
-        "group": "Eda",
-        "old_rank": 37,
-        "new_rank": 36,
-        "change": 1
-      },
-      {
-        "character": "ーMofyー",
+        "character": "おすぎとぴーこ",
         "group": "Virba",
-        "old_rank": 38,
-        "new_rank": 37,
-        "change": 1
-      },
-      {
-        "character": "れいしす",
-        "group": "Eda",
-        "old_rank": 38,
-        "new_rank": 37,
-        "change": 1
-      },
-      {
-        "character": "sumibi",
-        "group": "Eda",
         "old_rank": 43,
         "new_rank": 42,
         "change": 1
       },
       {
+        "character": "へっぽこ牧太郎",
+        "group": "Virba",
+        "old_rank": 44,
+        "new_rank": 43,
+        "change": 1
+      },
+      {
         "character": "UEPOM",
         "group": "Virba",
-        "old_rank": 46,
-        "new_rank": 45,
+        "old_rank": 45,
+        "new_rank": 44,
         "change": 1
       },
       {
         "character": "みっくー",
         "group": "Virba",
-        "old_rank": 52,
-        "new_rank": 51,
-        "change": 1
-      },
-      {
-        "character": "偽やんきっちゃま",
-        "group": "Eda",
-        "old_rank": 54,
-        "new_rank": 53,
-        "change": 1
-      },
-      {
-        "character": "バステト",
-        "group": "Virba",
-        "old_rank": 54,
-        "new_rank": 53,
+        "old_rank": 51,
+        "new_rank": 50,
         "change": 1
       },
       {
         "character": "syuurann",
         "group": "Eda",
-        "old_rank": 57,
-        "new_rank": 56,
+        "old_rank": 56,
+        "new_rank": 55,
         "change": 1
       },
       {
-        "character": "ちゅるななちゃま",
+        "character": "邪夢JAM",
+        "group": "Virba",
+        "old_rank": 58,
+        "new_rank": 57,
+        "change": 1
+      },
+      {
+        "character": "ふわしょこちゃま",
         "group": "Eda",
-        "old_rank": 59,
-        "new_rank": 58,
+        "old_rank": 62,
+        "new_rank": 61,
         "change": 1
       },
       {
         "character": "ffoxxy",
         "group": "Eda",
-        "old_rank": 69,
-        "new_rank": 68,
+        "old_rank": 68,
+        "new_rank": 67,
         "change": 1
       },
       {
         "character": "超ハブ太郎",
         "group": "Eda",
-        "old_rank": 74,
-        "new_rank": 73,
+        "old_rank": 73,
+        "new_rank": 72,
         "change": 1
       },
       {
-        "character": "ーBambiー",
-        "group": "Eda",
+        "character": "oどきんちゃんo",
+        "group": "Virba",
+        "old_rank": 73,
+        "new_rank": 72,
+        "change": 1
+      },
+      {
+        "character": "シンデレラボーイ",
+        "group": "Virba",
         "old_rank": 75,
         "new_rank": 74,
         "change": 1
       },
       {
-        "character": "ぽっぽ13",
+        "character": "oばいきんまんo",
+        "group": "Virba",
+        "old_rank": 77,
+        "new_rank": 76,
+        "change": 1
+      },
+      {
+        "character": "れぷれ",
+        "group": "Virba",
+        "old_rank": 78,
+        "new_rank": 77,
+        "change": 1
+      },
+      {
+        "character": "ぽす太郎",
+        "group": "Virba",
+        "old_rank": 79,
+        "new_rank": 78,
+        "change": 1
+      },
+      {
+        "character": "かいりちゃま",
         "group": "Eda",
         "old_rank": 80,
         "new_rank": 79,
         "change": 1
       },
       {
-        "character": "RONTAMA",
+        "character": "ぴょーんぴょーん",
+        "group": "Virba",
+        "old_rank": 80,
+        "new_rank": 79,
+        "change": 1
+      },
+      {
+        "character": "BICHOBI",
+        "group": "Eda",
+        "old_rank": 82,
+        "new_rank": 81,
+        "change": 1
+      },
+      {
+        "character": "ぐらすぅ",
         "group": "Virba",
         "old_rank": 83,
         "new_rank": 82,
         "change": 1
       },
       {
-        "character": "Litz",
+        "character": "若年寄",
         "group": "Virba",
-        "old_rank": 87,
-        "new_rank": 86,
+        "old_rank": 84,
+        "new_rank": 83,
         "change": 1
       },
       {
-        "character": "MEVIUS",
+        "character": "Litz",
         "group": "Virba",
-        "old_rank": 90,
-        "new_rank": 89,
+        "old_rank": 86,
+        "new_rank": 85,
+        "change": 1
+      },
+      {
+        "character": "xあさスズメx",
+        "group": "Eda",
+        "old_rank": 86,
+        "new_rank": 85,
         "change": 1
       },
       {
         "character": "結弦",
         "group": "Eda",
-        "old_rank": 90,
-        "new_rank": 89,
+        "old_rank": 89,
+        "new_rank": 88,
         "change": 1
       },
       {
-        "character": "ジゼル",
-        "group": "Virba",
+        "character": "coko",
+        "group": "Eda",
         "old_rank": 93,
         "new_rank": 92,
         "change": 1
       },
       {
+        "character": "oニケo",
+        "group": "Virba",
+        "old_rank": 94,
+        "new_rank": 93,
+        "change": 1
+      },
+      {
         "character": "ゆたすりー",
         "group": "Eda",
+        "old_rank": 94,
+        "new_rank": 93,
+        "change": 1
+      },
+      {
+        "character": "バーサス",
+        "group": "Virba",
         "old_rank": 95,
         "new_rank": 94,
         "change": 1
       },
       {
-        "character": "糸色女子言周",
+        "character": "ダディ",
+        "group": "Eda",
+        "old_rank": 97,
+        "new_rank": 96,
+        "change": 1
+      },
+      {
+        "character": "唯我独尊太郎",
         "group": "Virba",
-        "old_rank": 100,
-        "new_rank": 99,
+        "old_rank": 98,
+        "new_rank": 97,
         "change": 1
       },
       {
         "character": "ちるちゃま",
         "group": "Eda",
-        "old_rank": 100,
-        "new_rank": 99,
+        "old_rank": 99,
+        "new_rank": 98,
         "change": 1
       }
     ],
     "rank_down": [
       {
-        "character": "ももちん",
+        "character": "まやちん",
         "group": "Eda",
-        "old_rank": 31,
+        "old_rank": 34,
         "new_rank": 38,
-        "change": 7
-      },
-      {
-        "character": "うりりん",
-        "group": "Virba",
-        "old_rank": 44,
-        "new_rank": 48,
         "change": 4
-      },
-      {
-        "character": "ぽす太郎",
-        "group": "Virba",
-        "old_rank": 76,
-        "new_rank": 79,
-        "change": 3
-      },
-      {
-        "character": "マンディ",
-        "group": "Eda",
-        "old_rank": 93,
-        "new_rank": 96,
-        "change": 3
-      },
-      {
-        "character": "せんとりー",
-        "group": "Virba",
-        "old_rank": 20,
-        "new_rank": 22,
-        "change": 2
-      },
-      {
-        "character": "ゆきくんJPN",
-        "group": "Eda",
-        "old_rank": 23,
-        "new_rank": 25,
-        "change": 2
-      },
-      {
-        "character": "嶽ちゃんマン",
-        "group": "Eda",
-        "old_rank": 28,
-        "new_rank": 30,
-        "change": 2
-      },
-      {
-        "character": "けるたろ",
-        "group": "Virba",
-        "old_rank": 45,
-        "new_rank": 47,
-        "change": 2
-      },
-      {
-        "character": "くろずぎんちゃん",
-        "group": "Eda",
-        "old_rank": 73,
-        "new_rank": 75,
-        "change": 2
       },
       {
         "character": "ナイスネイチャ",
         "group": "Virba",
-        "old_rank": 74,
-        "new_rank": 76,
-        "change": 2
-      },
-      {
-        "character": "ぴょーんぴょーん",
-        "group": "Virba",
-        "old_rank": 78,
+        "old_rank": 76,
         "new_rank": 80,
-        "change": 2
+        "change": 4
       },
       {
-        "character": "綺稀",
-        "group": "Eda",
-        "old_rank": 79,
-        "new_rank": 81,
-        "change": 2
-      },
-      {
-        "character": "ぐらすぅ",
+        "character": "駄馬頭琴",
         "group": "Virba",
-        "old_rank": 81,
-        "new_rank": 83,
+        "old_rank": 31,
+        "new_rank": 34,
+        "change": 3
+      },
+      {
+        "character": "yuユタta",
+        "group": "Virba",
+        "old_rank": 42,
+        "new_rank": 45,
+        "change": 3
+      },
+      {
+        "character": "Nyaro",
+        "group": "Virba",
+        "old_rank": 50,
+        "new_rank": 53,
+        "change": 3
+      },
+      {
+        "character": "くろずぎんちゃん",
+        "group": "Eda",
+        "old_rank": 75,
+        "new_rank": 78,
+        "change": 3
+      },
+      {
+        "character": "いそちゃま",
+        "group": "Eda",
+        "old_rank": 55,
+        "new_rank": 57,
         "change": 2
       },
       {
-        "character": "若年寄",
+        "character": "RONTAMA",
         "group": "Virba",
         "old_rank": 82,
         "new_rank": 84,
         "change": 2
       },
       {
-        "character": "ピコ417",
-        "group": "Virba",
-        "old_rank": 88,
-        "new_rank": 90,
-        "change": 2
-      },
-      {
-        "character": "Mamypoko",
-        "group": "Virba",
-        "old_rank": 89,
-        "new_rank": 91,
+        "character": "にゃんこ隊長",
+        "group": "Eda",
+        "old_rank": 92,
+        "new_rank": 94,
         "change": 2
       },
       {
         "character": "ロセリックス",
         "group": "Virba",
-        "old_rank": 91,
-        "new_rank": 93,
+        "old_rank": 93,
+        "new_rank": 95,
         "change": 2
       },
       {
-        "character": "おとくちゃま",
-        "group": "Eda",
-        "old_rank": 96,
-        "new_rank": 98,
-        "change": 2
-      },
-      {
-        "character": "紫苑くん",
-        "group": "Eda",
-        "old_rank": 98,
-        "new_rank": 100,
-        "change": 2
-      },
-      {
-        "character": "白光するblan",
+        "character": "いずみ",
         "group": "Virba",
-        "old_rank": 11,
-        "new_rank": 12,
+        "old_rank": 24,
+        "new_rank": 25,
         "change": 1
       },
       {
-        "character": "亀仙忍",
+        "character": "ひろぽん",
         "group": "Eda",
-        "old_rank": 17,
-        "new_rank": 18,
+        "old_rank": 31,
+        "new_rank": 32,
         "change": 1
       },
       {
-        "character": "駄馬頭琴",
-        "group": "Virba",
-        "old_rank": 30,
-        "new_rank": 31,
-        "change": 1
-      },
-      {
-        "character": "月華",
-        "group": "Virba",
+        "character": "あきちゃま",
+        "group": "Eda",
         "old_rank": 32,
         "new_rank": 33,
         "change": 1
       },
       {
-        "character": "ぷちにゃんこ",
-        "group": "Virba",
-        "old_rank": 37,
-        "new_rank": 38,
-        "change": 1
-      },
-      {
-        "character": "ぎんぴー",
+        "character": "ぽむ爺ちゃま",
         "group": "Eda",
-        "old_rank": 42,
-        "new_rank": 43,
+        "old_rank": 33,
+        "new_rank": 34,
         "change": 1
       },
       {
-        "character": "へっぽこ牧太郎",
-        "group": "Virba",
-        "old_rank": 43,
-        "new_rank": 44,
-        "change": 1
-      },
-      {
-        "character": "いるちむ",
+        "character": "Chieften",
         "group": "Eda",
-        "old_rank": 45,
-        "new_rank": 46,
+        "old_rank": 35,
+        "new_rank": 36,
+        "change": 1
+      },
+      {
+        "character": "ナブディス",
+        "group": "Virba",
+        "old_rank": 35,
+        "new_rank": 36,
+        "change": 1
+      },
+      {
+        "character": "まいる",
+        "group": "Virba",
+        "old_rank": 36,
+        "new_rank": 37,
         "change": 1
       },
       {
         "character": "CHUMP",
         "group": "Eda",
-        "old_rank": 46,
-        "new_rank": 47,
+        "old_rank": 47,
+        "new_rank": 48,
         "change": 1
       },
       {
-        "character": "あるぱんちゅ",
-        "group": "Virba",
+        "character": "煌茶燦",
+        "group": "Eda",
         "old_rank": 48,
         "new_rank": 49,
         "change": 1
       },
       {
-        "character": "あおたろ",
-        "group": "Virba",
-        "old_rank": 51,
-        "new_rank": 52,
-        "change": 1
-      },
-      {
-        "character": "超あるふred",
-        "group": "Eda",
-        "old_rank": 53,
-        "new_rank": 54,
-        "change": 1
-      },
-      {
-        "character": "ヴィオラo",
-        "group": "Virba",
-        "old_rank": 53,
-        "new_rank": 54,
-        "change": 1
-      },
-      {
         "character": "さぁばちゃま",
         "group": "Eda",
-        "old_rank": 56,
-        "new_rank": 57,
+        "old_rank": 57,
+        "new_rank": 58,
         "change": 1
       },
       {
-        "character": "やどんちゃん",
-        "group": "Eda",
-        "old_rank": 58,
-        "new_rank": 59,
+        "character": "もぐらまん",
+        "group": "Virba",
+        "old_rank": 57,
+        "new_rank": 58,
         "change": 1
       },
       {
-        "character": "かわうそごろう",
+        "character": "ななしちゃま",
         "group": "Eda",
-        "old_rank": 68,
-        "new_rank": 69,
+        "old_rank": 61,
+        "new_rank": 62,
+        "change": 1
+      },
+      {
+        "character": "指宿",
+        "group": "Virba",
+        "old_rank": 66,
+        "new_rank": 67,
+        "change": 1
+      },
+      {
+        "character": "魔天ノ人",
+        "group": "Virba",
+        "old_rank": 67,
+        "new_rank": 68,
+        "change": 1
+      },
+      {
+        "character": "ばはーとちゃま",
+        "group": "Eda",
+        "old_rank": 67,
+        "new_rank": 68,
+        "change": 1
+      },
+      {
+        "character": "珍極丸",
+        "group": "Eda",
+        "old_rank": 72,
+        "new_rank": 73,
+        "change": 1
+      },
+      {
+        "character": "べろりんぬ",
+        "group": "Virba",
+        "old_rank": 72,
+        "new_rank": 73,
         "change": 1
       },
       {
         "character": "アルシア",
         "group": "Virba",
-        "old_rank": 73,
-        "new_rank": 74,
+        "old_rank": 74,
+        "new_rank": 75,
         "change": 1
       },
       {
-        "character": "れぷれ",
-        "group": "Virba",
-        "old_rank": 77,
-        "new_rank": 78,
+        "character": "きづなぁ",
+        "group": "Eda",
+        "old_rank": 76,
+        "new_rank": 77,
         "change": 1
       },
       {
-        "character": "BICHOBI",
+        "character": "ぽっぽ13",
+        "group": "Eda",
+        "old_rank": 79,
+        "new_rank": 80,
+        "change": 1
+      },
+      {
+        "character": "綺稀",
         "group": "Eda",
         "old_rank": 81,
         "new_rank": 82,
         "change": 1
       },
       {
-        "character": "こんそめぱんち",
+        "character": "UKA",
         "group": "Virba",
-        "old_rank": 86,
-        "new_rank": 87,
+        "old_rank": 85,
+        "new_rank": 86,
         "change": 1
       },
       {
-        "character": "靉篷楴",
+        "character": "名犯人コナソ",
         "group": "Eda",
-        "old_rank": 89,
-        "new_rank": 90,
+        "old_rank": 85,
+        "new_rank": 86,
         "change": 1
       },
       {
-        "character": "うえぇぇーい",
+        "character": "まるあき",
         "group": "Eda",
-        "old_rank": 94,
-        "new_rank": 95,
+        "old_rank": 88,
+        "new_rank": 89,
+        "change": 1
+      },
+      {
+        "character": "マンディ",
+        "group": "Eda",
+        "old_rank": 96,
+        "new_rank": 97,
+        "change": 1
+      },
+      {
+        "character": "せっけんパンダ",
+        "group": "Virba",
+        "old_rank": 97,
+        "new_rank": 98,
+        "change": 1
+      },
+      {
+        "character": "おとくちゃま",
+        "group": "Eda",
+        "old_rank": 98,
+        "new_rank": 99,
         "change": 1
       }
     ],
-    "entry": [
-      {
-        "character": "ダリアジョン",
-        "group": "Virba",
-        "new_rank": 100,
-        "first_observation": true
-      }
-    ],
+    "entry": [],
     "exit": [],
     "level_up": [
       {
-        "character": "じぇけ",
-        "group": "Virba",
-        "old_level": 99,
-        "new_level": 100,
+        "character": "ももちん",
+        "group": "Eda",
+        "old_level": 100,
+        "new_level": 101,
+        "change": 1
+      },
+      {
+        "character": "masaki",
+        "group": "Eda",
+        "old_level": 98,
+        "new_level": 99,
         "change": 1
       }
     ],
-    "level_down": [
-      {
-        "character": "ももちん",
-        "group": "Eda",
-        "old_level": 101,
-        "new_level": 100,
-        "change": 1
-      }
-    ]
+    "level_down": []
   },
   "changes": {
     "server_change": [],
-    "guild_change": []
+    "guild_change": [
+      {
+        "character": "じるちゃま",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "偽やんきっちゃま",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "びー先輩",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "あきちゃま",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "てくちゃま",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "ちゅるななちゃま",
+        "group": "Eda",
+        "old_value": "なみだふくよ",
+        "new_value": "ナミダフクネ",
+        "details": {
+          "from_guild": "なみだふくよ",
+          "to_guild": "ナミダフクネ"
+        }
+      },
+      {
+        "character": "トリリズム",
+        "group": "Virba",
+        "old_value": "Harmony",
+        "new_value": "ー紙吹雪ー",
+        "details": {
+          "from_guild": "Harmony",
+          "to_guild": "ー紙吹雪ー"
+        }
+      },
+      {
+        "character": "唯我独尊太郎",
+        "group": "Virba",
+        "old_value": "Harmony",
+        "new_value": "天上天下",
+        "details": {
+          "from_guild": "Harmony",
+          "to_guild": "天上天下"
+        }
+      }
+    ]
   },
   "current_ranking": {
     "Eda": [
@@ -841,7 +844,7 @@
         "character": "じるちゃま",
         "level": 101,
         "server": "Eda4",
-        "guild": "なみだふくよ",
+        "guild": "ナミダフクネ",
         "tracking_id": "player_320634a2b6a78918"
       },
       {
@@ -873,7 +876,7 @@
         "character": "てくちゃま",
         "level": 101,
         "server": "Eda4",
-        "guild": "なみだふくよ",
+        "guild": "ナミダフクネ",
         "tracking_id": "player_10c89b6a63856c7d"
       },
       {
@@ -910,6 +913,14 @@
       },
       {
         "rank": 31,
+        "character": "ももちん",
+        "level": 101,
+        "server": "Eda1",
+        "guild": "5secret",
+        "tracking_id": "player_31f9c4bcc559694d"
+      },
+      {
+        "rank": 32,
         "character": "ひろぽん",
         "level": 100,
         "server": "Eda1",
@@ -917,15 +928,15 @@
         "tracking_id": "player_9aa6859d1141f5d9"
       },
       {
-        "rank": 32,
+        "rank": 33,
         "character": "あきちゃま",
         "level": 100,
         "server": "Eda4",
-        "guild": "なみだふくよ",
+        "guild": "ナミダフクネ",
         "tracking_id": "player_37fbe578675a25fa"
       },
       {
-        "rank": 33,
+        "rank": 34,
         "character": "ぽむ爺ちゃま",
         "level": 100,
         "server": "Eda4",
@@ -933,28 +944,20 @@
         "tracking_id": "player_ba836878950f041f"
       },
       {
-        "rank": 34,
-        "character": "まやちん",
-        "level": 100,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_a2fb5911a78640ec"
-      },
-      {
         "rank": 35,
-        "character": "Chieften",
-        "level": 100,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_47bb68f1fa8c88a5"
-      },
-      {
-        "rank": 36,
         "character": "珍獄卿",
         "level": 100,
         "server": "Eda3",
         "guild": "わっしょい",
         "tracking_id": "player_d5649fb4b51a69d2"
+      },
+      {
+        "rank": 36,
+        "character": "Chieften",
+        "level": 100,
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_47bb68f1fa8c88a5"
       },
       {
         "rank": 37,
@@ -966,11 +969,11 @@
       },
       {
         "rank": 38,
-        "character": "ももちん",
+        "character": "まやちん",
         "level": 100,
-        "server": "Eda1",
-        "guild": "5secret",
-        "tracking_id": "player_31f9c4bcc559694d"
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_a2fb5911a78640ec"
       },
       {
         "rank": 39,
@@ -1038,6 +1041,14 @@
       },
       {
         "rank": 47,
+        "character": "ADA",
+        "level": 100,
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_8a15fea9a8880c22"
+      },
+      {
+        "rank": 48,
         "character": "CHUMP",
         "level": 100,
         "server": "Eda1",
@@ -1045,20 +1056,12 @@
         "tracking_id": "player_665abd71c19ca17f"
       },
       {
-        "rank": 48,
+        "rank": 49,
         "character": "煌茶燦",
         "level": 100,
         "server": "Eda4",
         "guild": "なみだふくよ",
         "tracking_id": "player_0a9dbeb755c5c9c5"
-      },
-      {
-        "rank": 49,
-        "character": "ADA",
-        "level": 100,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_8a15fea9a8880c22"
       },
       {
         "rank": 50,
@@ -1089,7 +1092,7 @@
         "character": "偽やんきっちゃま",
         "level": 100,
         "server": "Eda4",
-        "guild": "なみだふくよ",
+        "guild": "ナミダフクネ",
         "tracking_id": "player_5c2fce5924bc842c"
       },
       {
@@ -1102,14 +1105,6 @@
       },
       {
         "rank": 55,
-        "character": "いそちゃま",
-        "level": 100,
-        "server": "Eda4",
-        "guild": "なみだふくよ",
-        "tracking_id": "player_d493cef93fb11dca"
-      },
-      {
-        "rank": 56,
         "character": "syuurann",
         "level": 100,
         "server": "Eda1",
@@ -1117,20 +1112,28 @@
         "tracking_id": "player_d2679f5b9ee2f75c"
       },
       {
+        "rank": 56,
+        "character": "ちゅるななちゃま",
+        "level": 100,
+        "server": "Eda4",
+        "guild": "ナミダフクネ",
+        "tracking_id": "player_9a307004de15e11a"
+      },
+      {
         "rank": 57,
+        "character": "いそちゃま",
+        "level": 100,
+        "server": "Eda4",
+        "guild": "なみだふくよ",
+        "tracking_id": "player_d493cef93fb11dca"
+      },
+      {
+        "rank": 58,
         "character": "さぁばちゃま",
         "level": 100,
         "server": "Eda4",
         "guild": "なみだふくよ",
         "tracking_id": "player_ecd0c1b43f7df42a"
-      },
-      {
-        "rank": 58,
-        "character": "ちゅるななちゃま",
-        "level": 100,
-        "server": "Eda4",
-        "guild": "なみだふくよ",
-        "tracking_id": "player_9a307004de15e11a"
       },
       {
         "rank": 59,
@@ -1150,19 +1153,19 @@
       },
       {
         "rank": 61,
-        "character": "ななしちゃま",
-        "level": 99,
-        "server": "Eda4",
-        "guild": "なみだふくよ",
-        "tracking_id": "player_54feda20c8d5ea97"
-      },
-      {
-        "rank": 62,
         "character": "ふわしょこちゃま",
         "level": 99,
         "server": "Eda4",
         "guild": "なみだしてんし",
         "tracking_id": "player_5e420e8ad002c49b"
+      },
+      {
+        "rank": 62,
+        "character": "ななしちゃま",
+        "level": 99,
+        "server": "Eda4",
+        "guild": "なみだふくよ",
+        "tracking_id": "player_54feda20c8d5ea97"
       },
       {
         "rank": 63,
@@ -1185,7 +1188,7 @@
         "character": "びー先輩",
         "level": 99,
         "server": "Eda4",
-        "guild": "なみだふくよ",
+        "guild": "ナミダフクネ",
         "tracking_id": "player_e5be20d1e6f619b3"
       },
       {
@@ -1198,19 +1201,19 @@
       },
       {
         "rank": 67,
-        "character": "ばはーとちゃま",
-        "level": 99,
-        "server": "Eda4",
-        "guild": "なみだふくよ",
-        "tracking_id": "player_5a4f8d03f2261490"
-      },
-      {
-        "rank": 68,
         "character": "ffoxxy",
         "level": 99,
         "server": "Eda3",
         "guild": "どっこいしょ",
         "tracking_id": "player_b1f721be9c1f3303"
+      },
+      {
+        "rank": 68,
+        "character": "ばはーとちゃま",
+        "level": 99,
+        "server": "Eda4",
+        "guild": "なみだふくよ",
+        "tracking_id": "player_5a4f8d03f2261490"
       },
       {
         "rank": 69,
@@ -1238,19 +1241,19 @@
       },
       {
         "rank": 72,
-        "character": "珍極丸",
-        "level": 99,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_302e06cc1afa249a"
-      },
-      {
-        "rank": 73,
         "character": "超ハブ太郎",
         "level": 99,
         "server": "Eda1",
         "guild": "5secret",
         "tracking_id": "player_ac313c45e9547946"
+      },
+      {
+        "rank": 73,
+        "character": "珍極丸",
+        "level": 99,
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_302e06cc1afa249a"
       },
       {
         "rank": 74,
@@ -1262,22 +1265,6 @@
       },
       {
         "rank": 75,
-        "character": "くろずぎんちゃん",
-        "level": 99,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_67cd741a13468762"
-      },
-      {
-        "rank": 76,
-        "character": "きづなぁ",
-        "level": 99,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_481115f34804968f"
-      },
-      {
-        "rank": 77,
         "character": "ワンタロウ",
         "level": 99,
         "server": "Eda4",
@@ -1285,7 +1272,7 @@
         "tracking_id": "player_6e3d6f119266808f"
       },
       {
-        "rank": 78,
+        "rank": 76,
         "character": "こたまん",
         "level": 99,
         "server": "Eda3",
@@ -1293,15 +1280,23 @@
         "tracking_id": "player_3fc32b90e1940b30"
       },
       {
-        "rank": 79,
-        "character": "ぽっぽ13",
+        "rank": 77,
+        "character": "きづなぁ",
         "level": 99,
-        "server": "Eda1",
-        "guild": "5secret",
-        "tracking_id": "player_0b8ec6182d208375"
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_481115f34804968f"
       },
       {
-        "rank": 80,
+        "rank": 78,
+        "character": "くろずぎんちゃん",
+        "level": 99,
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_67cd741a13468762"
+      },
+      {
+        "rank": 79,
         "character": "かいりちゃま",
         "level": 99,
         "server": "Eda4",
@@ -1309,20 +1304,28 @@
         "tracking_id": "player_61584cc4aae0a2d3"
       },
       {
-        "rank": 81,
-        "character": "綺稀",
+        "rank": 80,
+        "character": "ぽっぽ13",
         "level": 99,
         "server": "Eda1",
-        "guild": "Nirvana",
-        "tracking_id": "player_10d72d2e7f20624c"
+        "guild": "5secret",
+        "tracking_id": "player_0b8ec6182d208375"
       },
       {
-        "rank": 82,
+        "rank": 81,
         "character": "BICHOBI",
         "level": 99,
         "server": "Eda1",
         "guild": "Overture",
         "tracking_id": "player_4f06e94edde78379"
+      },
+      {
+        "rank": 82,
+        "character": "綺稀",
+        "level": 99,
+        "server": "Eda1",
+        "guild": "Nirvana",
+        "tracking_id": "player_10d72d2e7f20624c"
       },
       {
         "rank": 83,
@@ -1342,19 +1345,19 @@
       },
       {
         "rank": 85,
-        "character": "名犯人コナソ",
-        "level": 99,
-        "server": "Eda1",
-        "guild": "oりあんo",
-        "tracking_id": "player_b55360aac941829e"
-      },
-      {
-        "rank": 86,
         "character": "xあさスズメx",
         "level": 99,
         "server": "Eda3",
         "guild": "わっしょい",
         "tracking_id": "player_d626d11ca328f99c"
+      },
+      {
+        "rank": 86,
+        "character": "名犯人コナソ",
+        "level": 99,
+        "server": "Eda1",
+        "guild": "oりあんo",
+        "tracking_id": "player_b55360aac941829e"
       },
       {
         "rank": 87,
@@ -1366,19 +1369,19 @@
       },
       {
         "rank": 88,
-        "character": "まるあき",
-        "level": 99,
-        "server": "Eda3",
-        "guild": "わっしょい",
-        "tracking_id": "player_bb4ff37c1d1f63ec"
-      },
-      {
-        "rank": 89,
         "character": "結弦",
         "level": 99,
         "server": "Eda3",
         "guild": "わっしょい",
         "tracking_id": "player_0d9720df2aba4d7f"
+      },
+      {
+        "rank": 89,
+        "character": "まるあき",
+        "level": 99,
+        "server": "Eda3",
+        "guild": "わっしょい",
+        "tracking_id": "player_bb4ff37c1d1f63ec"
       },
       {
         "rank": 90,
@@ -1398,14 +1401,6 @@
       },
       {
         "rank": 92,
-        "character": "にゃんこ隊長",
-        "level": 99,
-        "server": "Eda1",
-        "guild": "5secret",
-        "tracking_id": "player_96254f9bc22358b3"
-      },
-      {
-        "rank": 93,
         "character": "coko",
         "level": 99,
         "server": "Eda3",
@@ -1413,12 +1408,20 @@
         "tracking_id": "player_e473fac5d5b420d5"
       },
       {
-        "rank": 94,
+        "rank": 93,
         "character": "ゆたすりー",
         "level": 99,
         "server": "Eda1",
         "guild": "5secret",
         "tracking_id": "player_9581d42b529a54c4"
+      },
+      {
+        "rank": 94,
+        "character": "にゃんこ隊長",
+        "level": 99,
+        "server": "Eda1",
+        "guild": "5secret",
+        "tracking_id": "player_96254f9bc22358b3"
       },
       {
         "rank": 95,
@@ -1430,14 +1433,6 @@
       },
       {
         "rank": 96,
-        "character": "マンディ",
-        "level": 99,
-        "server": "Eda3",
-        "guild": "ぴよぴよ団",
-        "tracking_id": "player_b066feaca35e7d7f"
-      },
-      {
-        "rank": 97,
         "character": "ダディ",
         "level": 99,
         "server": "Eda3",
@@ -1445,15 +1440,15 @@
         "tracking_id": "player_0d120fcfe12791a9"
       },
       {
-        "rank": 98,
-        "character": "おとくちゃま",
+        "rank": 97,
+        "character": "マンディ",
         "level": 99,
-        "server": "Eda4",
-        "guild": "なみだふくよ",
-        "tracking_id": "player_c30d0fe96f51b1d6"
+        "server": "Eda3",
+        "guild": "ぴよぴよ団",
+        "tracking_id": "player_b066feaca35e7d7f"
       },
       {
-        "rank": 99,
+        "rank": 98,
         "character": "ちるちゃま",
         "level": 99,
         "server": "Eda4",
@@ -1461,12 +1456,20 @@
         "tracking_id": "player_b6e24a2df482820c"
       },
       {
-        "rank": 100,
-        "character": "紫苑くん",
+        "rank": 99,
+        "character": "おとくちゃま",
         "level": 99,
-        "server": "Eda1",
-        "guild": "5secret",
-        "tracking_id": "player_f346490d17cb69c6"
+        "server": "Eda4",
+        "guild": "なみだふくよ",
+        "tracking_id": "player_c30d0fe96f51b1d6"
+      },
+      {
+        "rank": 100,
+        "character": "masaki",
+        "level": 99,
+        "server": "Eda4",
+        "guild": "なみだふくよ",
+        "tracking_id": "player_b84064783ca13c5e"
       }
     ],
     "Virba": [
@@ -1656,19 +1659,19 @@
       },
       {
         "rank": 24,
-        "character": "いずみ",
-        "level": 100,
-        "server": "Virba3",
-        "guild": "ねこはら帝国",
-        "tracking_id": "player_7eeb69db45c0cf12"
-      },
-      {
-        "rank": 25,
         "character": "ひまちゃん",
         "level": 100,
         "server": "Virba3",
         "guild": "月花町の安らげ荘",
         "tracking_id": "player_108f992f9e751f14"
+      },
+      {
+        "rank": 25,
+        "character": "いずみ",
+        "level": 100,
+        "server": "Virba3",
+        "guild": "ねこはら帝国",
+        "tracking_id": "player_7eeb69db45c0cf12"
       },
       {
         "rank": 26,
@@ -1712,19 +1715,19 @@
       },
       {
         "rank": 31,
-        "character": "駄馬頭琴",
-        "level": 99,
-        "server": "Virba4",
-        "guild": "",
-        "tracking_id": "player_18ba0c5e9ae6fd0d"
-      },
-      {
-        "rank": 32,
         "character": "ーAMIー",
         "level": 99,
         "server": "Virba4",
         "guild": "朧桜",
         "tracking_id": "player_af023f4d4e3f360d"
+      },
+      {
+        "rank": 32,
+        "character": "Bye",
+        "level": 99,
+        "server": "Virba1",
+        "guild": "NoWords",
+        "tracking_id": "player_128901223aac8df3"
       },
       {
         "rank": 33,
@@ -1736,14 +1739,22 @@
       },
       {
         "rank": 34,
-        "character": "Bye",
+        "character": "駄馬頭琴",
         "level": 99,
-        "server": "Virba1",
-        "guild": "NoWords",
-        "tracking_id": "player_128901223aac8df3"
+        "server": "Virba4",
+        "guild": "",
+        "tracking_id": "player_18ba0c5e9ae6fd0d"
       },
       {
         "rank": 35,
+        "character": "ーMofyー",
+        "level": 99,
+        "server": "Virba3",
+        "guild": "ねこはら帝国",
+        "tracking_id": "player_741d92269a4c1a05"
+      },
+      {
+        "rank": 36,
         "character": "ナブディス",
         "level": 99,
         "server": "Virba3",
@@ -1751,20 +1762,12 @@
         "tracking_id": "player_1cce925cc58c69e1"
       },
       {
-        "rank": 36,
+        "rank": 37,
         "character": "まいる",
         "level": 99,
         "server": "Virba3",
         "guild": "すうぃーてぃす",
         "tracking_id": "player_ae5fdb07c488cd39"
-      },
-      {
-        "rank": 37,
-        "character": "ーMofyー",
-        "level": 99,
-        "server": "Virba3",
-        "guild": "ねこはら帝国",
-        "tracking_id": "player_741d92269a4c1a05"
       },
       {
         "rank": 38,
@@ -1800,14 +1803,6 @@
       },
       {
         "rank": 42,
-        "character": "yuユタta",
-        "level": 99,
-        "server": "Virba4",
-        "guild": "朧桜",
-        "tracking_id": "player_655f0b63a85a0f75"
-      },
-      {
-        "rank": 43,
         "character": "おすぎとぴーこ",
         "level": 99,
         "server": "Virba4",
@@ -1815,7 +1810,7 @@
         "tracking_id": "player_d4a2c3c1d77ff5b6"
       },
       {
-        "rank": 44,
+        "rank": 43,
         "character": "へっぽこ牧太郎",
         "level": 99,
         "server": "Virba4",
@@ -1823,12 +1818,20 @@
         "tracking_id": "player_6c3624ae5087b46a"
       },
       {
-        "rank": 45,
+        "rank": 44,
         "character": "UEPOM",
         "level": 99,
         "server": "Virba4",
         "guild": "朧桜",
         "tracking_id": "player_c39dfc0aa8e0e671"
+      },
+      {
+        "rank": 45,
+        "character": "yuユタta",
+        "level": 99,
+        "server": "Virba4",
+        "guild": "朧桜",
+        "tracking_id": "player_655f0b63a85a0f75"
       },
       {
         "rank": 46,
@@ -1864,19 +1867,19 @@
       },
       {
         "rank": 50,
-        "character": "Nyaro",
-        "level": 99,
-        "server": "Virba4",
-        "guild": "猫部屋",
-        "tracking_id": "player_21c389d721e55359"
-      },
-      {
-        "rank": 51,
         "character": "みっくー",
         "level": 99,
         "server": "Virba3",
         "guild": "ねこはら帝国",
         "tracking_id": "player_0acd179b3d07febd"
+      },
+      {
+        "rank": 51,
+        "character": "バステト",
+        "level": 99,
+        "server": "Virba3",
+        "guild": "ねこはら帝国",
+        "tracking_id": "player_4e57c9da1e524fd4"
       },
       {
         "rank": 52,
@@ -1888,11 +1891,11 @@
       },
       {
         "rank": 53,
-        "character": "バステト",
+        "character": "Nyaro",
         "level": 99,
-        "server": "Virba3",
-        "guild": "ねこはら帝国",
-        "tracking_id": "player_4e57c9da1e524fd4"
+        "server": "Virba4",
+        "guild": "猫部屋",
+        "tracking_id": "player_21c389d721e55359"
       },
       {
         "rank": 54,
@@ -1920,19 +1923,19 @@
       },
       {
         "rank": 57,
-        "character": "もぐらまん",
-        "level": 99,
-        "server": "Virba3",
-        "guild": "ねこはら帝国",
-        "tracking_id": "player_a37655f07c563ca9"
-      },
-      {
-        "rank": 58,
         "character": "邪夢JAM",
         "level": 99,
         "server": "Virba4",
         "guild": "猫と愉快な仲間",
         "tracking_id": "player_2575caa4019f717c"
+      },
+      {
+        "rank": 58,
+        "character": "もぐらまん",
+        "level": 99,
+        "server": "Virba3",
+        "guild": "ねこはら帝国",
+        "tracking_id": "player_a37655f07c563ca9"
       },
       {
         "rank": 59,
@@ -1992,6 +1995,14 @@
       },
       {
         "rank": 66,
+        "character": "T4Y",
+        "level": 98,
+        "server": "Virba1",
+        "guild": "サーフィス",
+        "tracking_id": "player_0fcdadacbdb08b00"
+      },
+      {
+        "rank": 67,
         "character": "指宿",
         "level": 98,
         "server": "Virba1",
@@ -1999,20 +2010,12 @@
         "tracking_id": "player_3f5759a406dff37e"
       },
       {
-        "rank": 67,
+        "rank": 68,
         "character": "魔天ノ人",
         "level": 98,
         "server": "Virba4",
         "guild": "朧桜",
         "tracking_id": "player_a610b97e3a471905"
-      },
-      {
-        "rank": 68,
-        "character": "T4Y",
-        "level": 98,
-        "server": "Virba1",
-        "guild": "サーフィス",
-        "tracking_id": "player_0fcdadacbdb08b00"
       },
       {
         "rank": 69,
@@ -2035,19 +2038,11 @@
         "character": "トリリズム",
         "level": 98,
         "server": "Virba4",
-        "guild": "",
+        "guild": "ー紙吹雪ー",
         "tracking_id": "player_fdbe3ec4b7643494"
       },
       {
         "rank": 72,
-        "character": "べろりんぬ",
-        "level": 98,
-        "server": "Virba4",
-        "guild": "猫部屋",
-        "tracking_id": "player_79b311c4484be058"
-      },
-      {
-        "rank": 73,
         "character": "oどきんちゃんo",
         "level": 98,
         "server": "Virba3",
@@ -2055,15 +2050,15 @@
         "tracking_id": "player_b50698d6fd08ccb3"
       },
       {
-        "rank": 74,
-        "character": "アルシア",
+        "rank": 73,
+        "character": "べろりんぬ",
         "level": 98,
-        "server": "Virba1",
-        "guild": "サーフィス",
-        "tracking_id": "player_4060de47cc3199bf"
+        "server": "Virba4",
+        "guild": "猫部屋",
+        "tracking_id": "player_79b311c4484be058"
       },
       {
-        "rank": 75,
+        "rank": 74,
         "character": "シンデレラボーイ",
         "level": 98,
         "server": "Virba3",
@@ -2071,23 +2066,23 @@
         "tracking_id": "player_dc580062a013639b"
       },
       {
-        "rank": 76,
-        "character": "ナイスネイチャ",
+        "rank": 75,
+        "character": "アルシア",
         "level": 98,
-        "server": "Virba4",
-        "guild": "全弾被弾",
-        "tracking_id": "player_4aefb4c3b9ebe933"
+        "server": "Virba1",
+        "guild": "サーフィス",
+        "tracking_id": "player_4060de47cc3199bf"
       },
       {
-        "rank": 77,
+        "rank": 76,
         "character": "oばいきんまんo",
         "level": 98,
         "server": "Virba3",
-        "guild": "",
+        "guild": "ねこはら帝国",
         "tracking_id": "player_a89e3abd41d6d5f5"
       },
       {
-        "rank": 78,
+        "rank": 77,
         "character": "れぷれ",
         "level": 98,
         "server": "Virba4",
@@ -2095,7 +2090,7 @@
         "tracking_id": "player_8b3a438243ed2c0c"
       },
       {
-        "rank": 79,
+        "rank": 78,
         "character": "ぽす太郎",
         "level": 98,
         "server": "Virba4",
@@ -2103,12 +2098,20 @@
         "tracking_id": "player_e2b7ae9db821fb2a"
       },
       {
-        "rank": 80,
+        "rank": 79,
         "character": "ぴょーんぴょーん",
         "level": 98,
         "server": "Virba3",
         "guild": "月花町の安らげ荘",
         "tracking_id": "player_4d1dbfe5a7122dc9"
+      },
+      {
+        "rank": 80,
+        "character": "ナイスネイチャ",
+        "level": 98,
+        "server": "Virba4",
+        "guild": "全弾被弾",
+        "tracking_id": "player_4aefb4c3b9ebe933"
       },
       {
         "rank": 81,
@@ -2120,14 +2123,6 @@
       },
       {
         "rank": 82,
-        "character": "RONTAMA",
-        "level": 98,
-        "server": "Virba1",
-        "guild": "サーフィス",
-        "tracking_id": "player_02b2fd4260c730ed"
-      },
-      {
-        "rank": 83,
         "character": "ぐらすぅ",
         "level": 98,
         "server": "Virba4",
@@ -2135,7 +2130,7 @@
         "tracking_id": "player_e7865bcbdbf303ff"
       },
       {
-        "rank": 84,
+        "rank": 83,
         "character": "若年寄",
         "level": 98,
         "server": "Virba2",
@@ -2143,20 +2138,28 @@
         "tracking_id": "player_7cd31452d67774c8"
       },
       {
-        "rank": 85,
-        "character": "UKA",
+        "rank": 84,
+        "character": "RONTAMA",
         "level": 98,
         "server": "Virba1",
         "guild": "サーフィス",
-        "tracking_id": "player_b35de568ce98d184"
+        "tracking_id": "player_02b2fd4260c730ed"
       },
       {
-        "rank": 86,
+        "rank": 85,
         "character": "Litz",
         "level": 98,
         "server": "Virba3",
         "guild": "すうぃーてぃす",
         "tracking_id": "player_d8f28856be677d14"
+      },
+      {
+        "rank": 86,
+        "character": "UKA",
+        "level": 98,
+        "server": "Virba1",
+        "guild": "サーフィス",
+        "tracking_id": "player_b35de568ce98d184"
       },
       {
         "rank": 87,
@@ -2203,19 +2206,11 @@
         "character": "ジゼル",
         "level": 98,
         "server": "Virba4",
-        "guild": "Harmony",
+        "guild": "",
         "tracking_id": "player_b02c4582c90417da"
       },
       {
         "rank": 93,
-        "character": "ロセリックス",
-        "level": 98,
-        "server": "Virba4",
-        "guild": "不思議の国",
-        "tracking_id": "player_4473fecc09723a6d"
-      },
-      {
-        "rank": 94,
         "character": "oニケo",
         "level": 98,
         "server": "Virba4",
@@ -2223,12 +2218,20 @@
         "tracking_id": "player_8ff111dbc010b93c"
       },
       {
-        "rank": 95,
+        "rank": 94,
         "character": "バーサス",
         "level": 98,
         "server": "Virba4",
         "guild": "猫と愉快な仲間",
         "tracking_id": "player_3833e3ff0e7bd640"
+      },
+      {
+        "rank": 95,
+        "character": "ロセリックス",
+        "level": 98,
+        "server": "Virba4",
+        "guild": "不思議の国",
+        "tracking_id": "player_4473fecc09723a6d"
       },
       {
         "rank": 96,
@@ -2240,19 +2243,19 @@
       },
       {
         "rank": 97,
+        "character": "唯我独尊太郎",
+        "level": 98,
+        "server": "Virba4",
+        "guild": "天上天下",
+        "tracking_id": "player_51c28e5b32d97370"
+      },
+      {
+        "rank": 98,
         "character": "せっけんパンダ",
         "level": 98,
         "server": "Virba4",
         "guild": "朧桜",
         "tracking_id": "player_db59fc85c4b76096"
-      },
-      {
-        "rank": 98,
-        "character": "唯我独尊太郎",
-        "level": 98,
-        "server": "Virba4",
-        "guild": "",
-        "tracking_id": "player_51c28e5b32d97370"
       },
       {
         "rank": 99,
@@ -2279,8 +2282,8 @@
         "104": 3,
         "103": 3,
         "102": 5,
-        "101": 17,
-        "100": 29,
+        "101": 18,
+        "100": 28,
         "99": 41
       },
       "Virba": {
@@ -2295,8 +2298,8 @@
     "server_distribution": {
       "Eda": {
         "Eda3": 43,
-        "Eda4": 30,
-        "Eda1": 26,
+        "Eda4": 31,
+        "Eda1": 25,
         "Eda2": 1
       },
       "Virba": {
@@ -2308,25 +2311,25 @@
     },
     "guild_distribution": {
       "わっしょい": 34,
-      "ねこはら帝国": 33,
-      "なみだふくよ": 28,
-      "5secret": 13,
+      "ねこはら帝国": 34,
+      "なみだふくよ": 23,
+      "5secret": 12,
       "朧桜": 12,
       "M2O": 6,
-      "Harmony": 6,
+      "ナミダフクネ": 6,
       "猫と愉快な仲間": 6,
       "サーフィス": 6,
       "Overture": 5,
       "oりあんo": 5,
       "月花町の安らげ荘": 5,
+      "Harmony": 5,
       "Nirvana": 3,
       "NoWords": 3,
       "ミーティス": 3,
       "れくいえむ": 3,
       "すうぃーてぃす": 3,
       "猫部屋": 3,
-      "なみだしてんし": 2,
-      "castra": 1
+      "なみだしてんし": 2
     }
   },
   "meta": {
